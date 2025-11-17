@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pagina</title>
+    <link rel="stylesheet" href="style.css"> <!-- Cambia styles.css a style.css -->
+</head>
+<body>
+    <header class="header">
+        <div class="menu container">
+            <a href="#" class="logo">logo</a>
+            <input type="checkbox" id="menu"/> <!-- Corregido "imput" a "input" -->
+            <label for="menu">
+                <img src="images/menu.png" alt="menu" class="menu-icono">
+            </label>
+            <nav class="navbar">
+                <ul>
+                    <li><a href="#">Inicio</a></li>
+                    <li><a href="#">servicios</a></li>
+                    <li><a href="#">productos</a></li>
+                    <li><a href="#">Contactos</a></li>
+                </ul>
+            </nav>
+            <div class="carrito-container">
+                <ul>
+                    <li class="submenu">
+                        <img src="images/car.svg" id="img-carrito" alt="carrito">
+                        <div id="carrito">
+                            <table id="lista-carrito">
+                                <thead>
+                                    <tr>
+                                        <th>Imagen</th>
+                                        <th>Nombre</th>
+                                        <th>Precio</th>
+                                        <th>Cantidad</th>
+                                        <th></th>
+                                    </tr>
+                                </thead>
+                                <tbody></tbody>
+                            </table>
+                            <a href="#" id="vaciar-carrito" class="button">Vaciar Carrito</a>
+                            <a href="#" id="procesar-pedido" class="button">Procesar Compra</a>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="header-content container"> <!-- Corregido "header-contet" a "header-content" -->
+            <div class="header-img">
+                <img src="images/right.png" alt="">
+            </div>
+            <div class="header-text">
+                <h1>ofertas especiales</h1>
+                <p>estrena lo mejor en el mercado</p>
+                <a href="#" class="button">Ver productos</a>
+            </div>
+        </div>
+    </header>
+<section class="ofert container">
+    <div class="ofert-1">
+        <img src="images/f1.jpeg" alt="">
+    </div>
+    <div class="ofert-txt">
+        <h3> producto 1</h3>
+        <a href="#" class="btn-2">informacion</a>
+    </div>
+
+    <div class="ofert-2">
+        <img src="images/f2.png" alt="">
+    </div>
+    <div class="ofert-txt">
+        <h3> producto 2</h3>
+        <a href="#" class="btn-2">informacion</a>
+    </div>
+
+    <div class="ofert-3">
+        <img src="images/f3.png" alt="">
+    </div>
+    <div class="ofert-txt">
+        <h3> producto 3</h3>
+        <a href="#" class="btn-2">informacion</a>
+    </div>
+        
+</section>
+<main class="productos container" id="lista-1">
+    <h2>Productos</h2>
+    <div class="productos-content"> <!-- Añadido contenedor para productos -->
+        <div class="producto">
+            <img src="images/1.png" alt="Producto 1">
+            <div class="producto-txt">
+                <h3>Elisyun</h3>
+                <p>Calidad premium</p>
+                <p class="precio">$1200</p>
+                <a href="#" class="btn-2 agregar-carrito" data-id="1">Agregar al carrito</a>
+            </div>
+        </div>
+
+        <div class="producto">
+            <img src="images/2.png" alt="">
+            <div class="producto-txt">
+                <h3>elisyun</h3>
+                <p>calidad premium</p>
+                <p class="precio">$1500</p>
+                <a href="#" class="btn-2 agregar-carrito" data-id="2">agregar al carrito</a>
+            </div>
+        </div>
+        <div class="producto">
+            <img src="images/3.png" alt="">
+            <div class="producto-txt">
+                <h3>elisyun</h3>
+                <p>calidad premium</p>
+                <p class="precio">$1800</p>
+                <a href="#" class="btn-2 agregar-carrito" data-id="3">agregar al carrito</a>
+            </div>
+        </div>
+        <div class="producto">
+            <img src="images/4.png" alt="">
+            <div class="producto-txt">
+                <h3>elisyun</h3>
+                <p>calidad premium</p>
+                <p class="precio">$2000</p>
+                <a href="#" class="btn-2 agregar-carrito" data-id="4">agregar al carrito</a>
+            </div>
+        </div>
+
+        <div class="producto">
+            <img src="images/5.png" alt="">
+            <div class="producto-txt">
+                <h3>elisyun</h3>
+                <p>calidad premium</p>
+                <p class="precio">$2200</p>
+                <a href="#" class="btn-2 agregar-carrito" data-id="5">agregar al carrito</a>
+            </div>
+        </div>
+        <div class="producto">
+            <img src="images/6.png" alt="">
+            <div class="producto-txt">
+                <h3>elisyun</h3>
+                <p>calidad premium</p>
+                <p class="precio">$2500</p>
+                <a href="#" class="btn-2 agregar-carrito" data-id="6">agregar al carrito</a>
+            </div>
+        </div>
+        <div class="producto">
+            <img src="images/7.png" alt="">
+            <div class="producto-txt">
+                <h3>elisyun</h3>
+                <p>calidad premium</p>
+                <p class="precio">$3000</p>
+                <a href="#" class="btn-2 agregar-carrito" data-id="7">agregar al carrito</a>
+            </div>
+        </div>
+        <div class="producto">
+            <img src="images/8.png" alt="">
+            <div class="producto-txt">
+                <h3>elisyun</h3>
+                <p>calidad premium</p>
+                <p class="precio">$3500</p>
+                <a href="#" class="btn-2 agregar-carrito" data-id="8">agregar al carrito</a>
+            </div>
+        </div>
+
+    </div>
+</main>
+
+<div class="carrito-container">
+    <ul>
+        <li class="submenu">
+            <img src="images/car.svg" id="img-carrito" alt="Carrito">
+            <div id="carrito">
+                <table id="lista-carrito">
+                    <tbody>
+                        <!-- Aquí se llenarán los productos del carrito -->
+                    </tbody>
+                </table>
+                <div class="cart-actions">
+                    <a href="#" id="vaciar-carrito" class="btn-2">Vaciar Carrito</a>
+                    <a href="#" id="procesar-pedido" class="btn-2">Procesar Compra</a>
+                </div>
+            </div>
+        </li>
+    </ul>
+</div>
+
+<section class="icons container">
+    <div class="icon-1">
+        <div class="icon-img" alt="">
+            <img src="images/i1.svg" alt="">
+        </div>
+        <div class="icon-txt">
+            <h3>envio gratis</h3>
+            <p>en compras mayores a $5000</p> 
+        </div>
+    </div>
+    <div class="icon-2">
+        <div class="icon-img" alt="">
+            <img src="images/i2.svg" alt="">
+        </div>
+        <div class="icon-txt">
+            <h3>atencion 24/7</h3>
+            <p>siempre a tu disposicion</p> 
+        </div>
+    </div>
+    <div class="icon-3">
+        <div class="icon-img" alt="">
+            <img src="images/i3.svg" alt="">
+        </div>
+        <div class="icon-txt">
+            <h3>mejores precios</h3>
+            <p>garantia de precio minimo</p> 
+        </div>
+    </div>
+    </section>
+
+    <section class="blog container">
+        <div class="blog-1">
+            <img src="images/b1.jpg" alt="">
+            <div class="blog-txt">
+                <h3>titulo del blog 1</h3>
+                <p>descripcion corta del blog 1</p>
+                <a href="#" class="btn-2">leer mas</a>
+            </div>
+        </div>
+        <div class="blog-2">
+            <img src="images/b2.jpg" alt="">
+            <div class="blog-txt">
+                <h3>titulo del blog 2</h3>
+                <p>descripcion corta del blog 2</p>
+                <a href="#" class="btn-2">leer mas</a>
+            </div>
+        </div>
+        <div class="blog-3">
+            <img src="images/b3.avif" alt="">
+            <div class="blog-txt">
+                <h3>titulo del blog 3</h3>
+                <p>descripcion corta del blog 3</p>
+                <a href="#" class="btn-2">leer mas</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">  <!-- Agregar este div container -->
+        <div class="link">
+            <h3> Lorem </h3>
+            <ul>
+                <li><a href="#">Inicio</a></li>
+                <li><a href="#">servicios</a></li>
+                <li><a href="#">productos</a></li>
+                <li><a href="#">Contactos</a></li>
+            </ul>
+        </div>
+        <div class="link">
+            <h3> Lorem </h3>
+            <ul>
+                <li><a href="#">Inicio</a></li>
+                <li><a href="#">servicios</a></li>
+                <li><a href="#">productos</a></li>
+                <li><a href="#">Contactos</a></li>
+            </ul>
+        </div>
+        <div class="link">
+            <h3> Lorem </h3>
+            <ul>
+                <li><a href="#">Inicio</a></li>
+                <li><a href="#">servicios</a></li>
+                <li><a href="#">productos</a></li>
+                <li><a href="#">Contactos</a></li>
+            </ul>
+        </div>
+        <div class="link">
+            <h3> Lorem </h3>
+            <ul>
+                <li><a href="#">Inicio</a></li>
+                <li><a href="#">servicios</a></li>
+                <li><a href="#">productos</a></li>
+                <li><a href="#">Contactos</a></li>
+            </ul>
+        </div>
+        </div> <!-- Cerrar div container -->
+    </footer>
+
+    <script src="script.js"></script>  <!-- Cambia scrip.js a script.js -->
+    
+</body>
+</html>
